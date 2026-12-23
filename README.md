@@ -1,4 +1,6 @@
-# Contexto del equipo
+<picture><source media="(prefers-color-scheme: dark)" srcset="marca-oscura.svg"><img src="marca.svg" alt="Relevo" width="320"></picture>
+
+# Relevo
 
 Aplicación de Windows que convierte los chats de trabajo en documentos cortos y al día: qué se decidió, quién se comprometió a qué y qué sigue esperando respuesta.
 
